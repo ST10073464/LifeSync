@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137355387911",
+    "project_id": "lifesync-erwin-2026",
+    "storage_bucket": "lifesync-erwin-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137355387911:android:6d2f394e0e136aab6bf6a2",
+        "android_client_info": {
+          "package_name": "com.mashobane.lifesync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDR7DmRNvJGRfe8xGHII9COxW-iLP0Ro2w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

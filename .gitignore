@@ -2,6 +2,7 @@
 .gradle
 /local.properties
 /.idea/caches
+/.idea/
 /.idea/libraries
 /.idea/modules.xml
 /.idea/workspace.xml
@@ -13,3 +14,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+/functions/node_modules/
+/functions/lib/
+/firebase-debug.log
+/firebase-debug.*.log
+/.firebase/
+/sharing/*.apk
